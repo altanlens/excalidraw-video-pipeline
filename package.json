@@ -25,7 +25,7 @@
   "license": "MIT",
   "dependencies": {
     "@excalidraw/excalidraw": "^0.17.0",
-    "excalidraw-animate": "^0.3.0",
+    "excalidraw-animate": "^0.7.1",
     "ffmpeg-static": "^5.2.0",
     "fluent-ffmpeg": "^2.1.2",
     "fs-extra": "^11.2.0",
